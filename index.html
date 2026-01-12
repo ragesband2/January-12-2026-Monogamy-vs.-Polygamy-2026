@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monogamy vs. Polygamy 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            padding: 20px;
+            color: #333;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+        
+        .subtitle {
+            color: #7f8c8d;
+            font-size: 1.2em;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            padding: 20px;
+        }
+        
+        .image-container {
+            display: flex;
+            justify-content: space-around;
+            margin: 30px 0;
+        }
+        
+        .image-card {
+            width: 45%;
+            text-align: center;
+        }
+        
+        .image-card img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: all 2s ease;
+            filter: hue-rotate(0deg) saturate(100%);
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+        
+        .image-card img:hover {
+            filter: hue-rotate(30deg) saturate(150%);
+            box-shadow: 0 0 20px 5px #3498db;
+            transform: scale(1.03);
+        }
+        
+        .image-card h3 {
+            margin-top: 15px;
+            color: #2c3e50;
+        }
+        
+        .table-container {
+            overflow-x: auto;
+            margin: 30px 0;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        th {
+            background-color: #3498db;
+            color: white;
+        }
+        
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        
+        .clickable {
+            color: #3498db;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        
+        .clickable:hover {
+            color: #2980b9;
+            text-decoration: underline;
+        }
+        
+        .bible-reference {
+            font-style: italic;
+            color: #7f8c8d;
+            font-size: 0.9em;
+        }
+        
+        .highlight-section {
+            background-color: #f8f9fa;
+            border-left: 5px solid #3498db;
+            padding: 20px;
+            margin: 30px 0;
+            border-radius: 0 10px 10px 0;
+        }
+        
+        .highlight-section h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+        
+        .highlight-section p {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #7f8c8d;
+            font-size: 0.9em;
+        }
+        
+        .voice-controls {
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+            gap: 20px;
+        }
+        
+        .voice-btn {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: all 0.3s ease;
+        }
+        
+        .voice-btn:hover {
+            background-color: #2980b9;
+            transform: translateY(-2px);
+        }
+        
+        .voice-btn.active {
+            background-color: #e74c3c;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Monogamy vs. Polygamy 2026</h1>
+        <p class="subtitle">Isang Pagsusuri sa Bibliya</p>
+    </header>
+    
+    <div class="container">
+        <div class="image-container">
+            <div class="image-card">
+                <img src="https://picsum.photos/seed/monogamy2026/600/400.jpg" alt="Monogamy">
+                <h3>Monogamy</h3>
+            </div>
+            <div class="image-card">
+                <img src="https://picsum.photos/seed/polygamy2026/600/400.jpg" alt="Polygamy">
+                <h3>Polygamy</h3>
+            </div>
+        </div>
+        
+        <div class="voice-controls">
+            <button class="voice-btn" id="maleVoice">Boses ng Lalaki</button>
+            <button class="voice-btn" id="femaleVoice">Boses ng Babae</button>
+        </div>
+        
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Paksa</th>
+                        <th>Monogamy</th>
+                        <th>Polygamy</th>
+                        <th>Biblikal na Sanggunian</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="clickable" data-text="Ang monogamy ay ang pagkakaroon ng isang asawa lamang, habang ang polygamy ay ang pagkakaroon ng higit sa isang asawa.">Depinisyons</span></td>
+                        <td>Isang asawa lamang</td>
+                        <td>Maraming asawa</td>
+                        <td><span class="bible-reference">Genesis 2:24</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="clickable" data-text="Sa Genesis, lumikha ang Dios ng isang babae para kay Adam, ngunit hindi nangangahulugan ito na ipinagbabawal ng Dios ang polygamy.">Unang Tao</span></td>
+                        <td>Adam at Eva</td>
+                        <td>Walang halimbawa sa Eden</td>
+                        <td><span class="bible-reference">Genesis 2:18-25</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="clickable" data-text">Si Abraham ay may asawang si Sara at kinuha niya si Hagar bilang kanyang pangalawang asawa. Hindi ang pagkakaroon ng maraming asawa ang sanhi ng problema, kundi ang pagmamataas ni Hagar kay Sara.">Abraham</span></td>
+                        <td>Sara</td>
+                        <td>Sara at Hagar</td>
+                        <td><span class="bible-reference">Genesis 16:1-4</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="clickable" data-text="Si Jacob ay may apat na asawa: Leah, Rachel, Bilhah, at Zilpah. Ang problema sa kanilang pamilya ay nagsimula nang magselos si Rachel sa pagkakaroon ng anak ni Leah.">Jacob</span></td>
+                        <td>Wala</td>
+                        <td>Leah, Rachel, Bilhah, Zilpah</td>
+                        <td><span class="bible-reference">Genesis 29-30</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="clickable" data-text="Si David ay may maraming asawa at concubines. Ayon sa 2 Samuel 12:8, ibinigay sa kanya ng Dios ang mga asawa niya. Ang kanyang kasalanan ay ang pagkuha sa asawa ng iba, hindi ang pagkakaroon ng maraming asawa.">David</span></td>
+                        <td>Wala</td>
+                        <td>Maraming asawa at concubines</td>
+                        <td><span class="bible-reference">2 Samuel 12:8, 1 Kings 15:5</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="clickable" data-text="Si Solomon ay may 700 asawa at 300 concubines. Ang kanyang kasalanan ay ang pagkuha sa mga dayuhang babae na sumasamba sa ibang diyos, hindi ang pagkakaroon ng maraming asawa.">Solomon</span></td>
+                        <td>Wala</td>
+                        <td>700 asawa at 300 concubines</td>
+                        <td><span class="bible-reference">1 Kings 11:1-2, Nehemiah 13:26</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="clickable" data-text="Sa Deuteronomio 17:17, pinapayuhan ang hari na huwag dagdagan ang mga asawa at kabayo. Ang salitang 'raba' sa Hebreo ay nangangahulugang labis o sobra, hindi isang bilang na tiyak.">Batas para sa Hari</span></td>
+                        <td>Isang asawa lamang</td>
+                        <td>Walang tiyak na limitasyon</td>
+                        <td><span class="bible-reference">Deuteronomy 17:17</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="clickable" data-text="Ang mga talatang 'husband of one wife' ay maaaring maling salin. Ang salitang Griyego na 'heis' o 'mias' ay maaaring isalin bilang 'a' o 'first' (una), hindi lamang 'one' (isa).">Maling Salin?</span></td>
+                        <td>Asawa ng isang lalaki</td>
+                        <td>Asawa ng kanyang unang asawa</td>
+                        <td><span class="bible-reference">1 Timothy 3:2, Titus 1:6</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="clickable" data-text="Sa Parabula ng Sampung Birhen, inilarawan ni Hesus ang kanyang sarili bilang isang bridegroom na kukuha ng limang birhen sa silid ng kasal. Ang salitang 'marriages' sa Griyego ay maramihan.">Parabola ni Hesus</span></td>
+                        <td>Isang kasal</td>
+                        <td>Maraming kasal</td>
+                        <td><span class="bible-reference">Matthew 25:1-13</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="clickable" data-text="Sa Jeremias 31:31-34, sinabi ng Dios na ang Bagong Tipan ay sa kanyang dalawang asawang Israel at Judah. Sa Isaiah 4, ang polygamy ay ipinakita bilang paraan para sa mga babae na alisin ang kanilang kahihiyan.">Propesiya para sa Hinaharap</span></td>
+                        <td>Isang asawa (Simbolo ng Iglesia)</td>
+                        <td>Dalawang asawa (Israel at Judah)</td>
+                        <td><span class="bible-reference">Jeremiah 31:31-34, Isaiah 4:1</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <div class="highlight-section">
+            <h2>Mga Punto mula sa Komento ni @Vic2point0</h2>
+            <p class="clickable" data-text="Hindi ang pagkakaroon ng dalawang asawa ang nagdulot ng alitan sa pagitan ni Sarah at Hagar. Sinabi lamang sa Bibliya na nagsimulang manglait si Hagar kay Sarah nang malaman niyang nabubuntis siya.">
+                Hindi ang pagkakaroon ng dalawang asawa ang nagdulot ng alitan sa pagitan ni Sarah at Hagar. Sinabi lamang sa Bibliya na nagsimulang manglait si Hagar kay Sarah nang malaman niyang nabubuntis siya.
+            </p>
+            <p class="bible-reference">Genesis 16:4</p>
+            
+            <p class="clickable" data-text="Parehong pamilya ni David at Solomon ay walang problema sa loob ng maraming taon habang may maraming asawa. Ang kanilang pagbagsak ay dahil sa pagkuha sa asawa ng iba (David) at sa pagkuha sa mga dayuhang babae na sumasamba sa ibang diyos (Solomon).">
+                Parehong pamilya ni David at Solomon ay walang problema sa loob ng maraming taon habang may maraming asawa. Ang kanilang pagbagsak ay dahil sa pagkuha sa asawa ng iba (David) at sa pagkuha sa mga dayuhang babae na sumasamba sa ibang diyos (Solomon).
+            </p>
+            <p class="bible-reference">2 Samuel 12:10, 1 Kings 11:1-2</p>
+            
+            <p class="clickable" data-text="Sinabi ng Dios kay Abimelech sa Genesis 20 na hindi siya nagkasala sa pagkuha ng pangalawang asawa. Sinabi rin na kumilos siya may integridad.">
+                Sinabi ng Dios kay Abimelech sa Genesis 20 na hindi siya nagkasala sa pagkuha ng pangalawang asawa. Sinabi rin na kumilos siya may integridad.
+            </p>
+            <p class="bible-reference">Genesis 20:1-7</p>
+            
+            <p class="clickable" data-text="Ang Deuteronomio 22:28-29 ay nagsasabing kung ang isang lalaki ay makipagtalik sa isang dalaga, dapat niya itong pakasalan. Walang sinabi na 'maliban na kung mayroon na siyang asawa'.">
+                Ang Deuteronomio 22:28-29 ay nagsasabing kung ang isang lalaki ay makipagtalik sa isang dalaga, dapat niya itong pakasalan. Walang sinabi na 'maliban na kung mayroon na siyang asawa'.
+            </p>
+            <p class="bible-reference">Deuteronomy 22:28-29</p>
+            
+            <p class="clickable" data-text="Hindi lohikal na dahilan ang 'lumikha ang Dios ng isang babae lang para kay Adam' upang sabihing ipinagbabawal ng Dios ang polygamy. Lalo na't sinabi ng Dios na ibinigay niya kay David ang kanyang mga asawa.">
+                Hindi lohikal na dahilan ang 'lumikha ang Dios ng isang babae lang para kay Adam' upang sabihing ipinagbabawal ng Dios ang polygamy. Lalo na't sinabi ng Dios na ibinigay niya kay David ang kanyang mga asawa.
+            </p>
+            <p class="bible-reference">2 Samuel 12:8</p>
+        </div>
+    </div>
+    
+    <footer>
+        <p>© 2026 Monogamy vs. Polygamy Study. Lahat ng karapatan ay nakalaan.</p>
+    </footer>
+    
+    <script>
+        // Check if browser supports speech synthesis
+        if ('speechSynthesis' in window) {
+            // Get available voices
+            let voices = [];
+            
+            function loadVoices() {
+                voices = speechSynthesis.getVoices();
+            }
+            
+            // Load voices
+            loadVoices();
+            
+            // Chrome loads voices asynchronously
+            if (speechSynthesis.onvoiceschanged !== undefined) {
+                speechSynthesis.onvoiceschanged = loadVoices;
+            }
+            
+            // Get male and female voices (if available)
+            function getMaleVoice() {
+                // Try to find a Filipino male voice
+                let maleVoice = voices.find(voice => 
+                    voice.lang.includes('fil') || voice.lang.includes('tl') && 
+                    (voice.name.includes('Male') || voice.name.includes('male'))
+                );
+                
+                // If no Filipino male voice, try any male voice
+                if (!maleVoice) {
+                    maleVoice = voices.find(voice => 
+                        voice.name.includes('Male') || voice.name.includes('male')
+                    );
+                }
+                
+                // If still no male voice, just use the first Filipino voice
+                if (!maleVoice) {
+                    maleVoice = voices.find(voice => 
+                        voice.lang.includes('fil') || voice.lang.includes('tl')
+                    );
+                }
+                
+                // If still no voice, use the default voice
+                if (!maleVoice) {
+                    maleVoice = voices[0];
+                }
+                
+                return maleVoice;
+            }
+            
+            function getFemaleVoice() {
+                // Try to find a Filipino female voice
+                let femaleVoice = voices.find(voice => 
+                    voice.lang.includes('fil') || voice.lang.includes('tl') && 
+                    (voice.name.includes('Female') || voice.name.includes('female'))
+                );
+                
+                // If no Filipino female voice, try any female voice
+                if (!femaleVoice) {
+                    femaleVoice = voices.find(voice => 
+                        voice.name.includes('Female') || voice.name.includes('female')
+                    );
+                }
+                
+                // If still no female voice, just use the first Filipino voice
+                if (!femaleVoice) {
+                    femaleVoice = voices.find(voice => 
+                        voice.lang.includes('fil') || voice.lang.includes('tl')
+                    );
+                }
+                
+                // If still no voice, use the default voice
+                if (!femaleVoice) {
+                    femaleVoice = voices[0];
+                }
+                
+                return femaleVoice;
+            }
+            
+            // Set up voice buttons
+            const maleVoiceBtn = document.getElementById('maleVoice');
+            const femaleVoiceBtn = document.getElementById('femaleVoice');
+            
+            let currentVoiceType = null;
+            
+            maleVoiceBtn.addEventListener('click', function() {
+                if (currentVoiceType === 'male') {
+                    speechSynthesis.cancel();
+                    currentVoiceType = null;
+                    maleVoiceBtn.classList.remove('active');
+                    femaleVoiceBtn.classList.remove('active');
+                } else {
+                    currentVoiceType = 'male';
+                    maleVoiceBtn.classList.add('active');
+                    femaleVoiceBtn.classList.remove('active');
+                }
+            });
+            
+            femaleVoiceBtn.addEventListener('click', function() {
+                if (currentVoiceType === 'female') {
+                    speechSynthesis.cancel();
+                    currentVoiceType = null;
+                    maleVoiceBtn.classList.remove('active');
+                    femaleVoiceBtn.classList.remove('active');
+                } else {
+                    currentVoiceType = 'female';
+                    femaleVoiceBtn.classList.add('active');
+                    maleVoiceBtn.classList.remove('active');
+                }
+            });
+            
+            // Set up clickable elements
+            const clickables = document.querySelectorAll('.clickable');
+            
+            clickables.forEach(element => {
+                element.addEventListener('click', function() {
+                    const text = this.getAttribute('data-text') || this.textContent;
+                    
+                    // Cancel any ongoing speech
+                    speechSynthesis.cancel();
+                    
+                    // Create new utterance
+                    const utterance = new SpeechSynthesisUtterance(text);
+                    
+                    // Set voice based on selected voice type
+                    if (currentVoiceType === 'male') {
+                        utterance.voice = getMaleVoice();
+                    } else if (currentVoiceType === 'female') {
+                        utterance.voice = getFemaleVoice();
+                    } else {
+                        // If no voice type selected, alternate between male and female
+                        utterance.voice = Math.random() > 0.5 ? getMaleVoice() : getFemaleVoice();
+                    }
+                    
+                    // Set language to Filipino if possible
+                    utterance.lang = 'fil-PH';
+                    
+                    // Speak the text
+                    speechSynthesis.speak(utterance);
+                });
+            });
+        } else {
+            console.log('Speech synthesis not supported');
+            // You could display a message to the user here
+        }
+    </script>
+</body>
+</html>
